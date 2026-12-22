@@ -5,21 +5,21 @@
 class McpDataPlatform < Formula
   desc "Semantic data platform MCP server with bidirectional cross-enrichment"
   homepage "https://github.com/txn2/mcp-data-platform"
-  version "1.194.0"
+  version "1.195.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/txn2/mcp-data-platform/releases/download/v1.194.0/mcp-data-platform_1.194.0_darwin_amd64.tar.gz"
-      sha256 "64f1f7a32dc13b722df1c7d5d99a42641d091be5906dcc5e9a395e4b01da3d9d"
+      url "https://github.com/txn2/mcp-data-platform/releases/download/v1.195.0/mcp-data-platform_1.195.0_darwin_amd64.tar.gz"
+      sha256 "f05d36d9d25cee670055eddbca32470f6d25fe3bbeb5c5e670f6e9e73a347fc1"
 
       def install
         bin.install "mcp-data-platform"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/txn2/mcp-data-platform/releases/download/v1.194.0/mcp-data-platform_1.194.0_darwin_arm64.tar.gz"
-      sha256 "4e47cfcb77d7647ed9a1029af58eee2787d3f35686f5c1e42e7be15f69341341"
+      url "https://github.com/txn2/mcp-data-platform/releases/download/v1.195.0/mcp-data-platform_1.195.0_darwin_arm64.tar.gz"
+      sha256 "f44a0f9d97df99dfa6530cd858e9aae216fc29f13c260105ff0466bf6410abbf"
 
       def install
         bin.install "mcp-data-platform"
@@ -29,15 +29,15 @@ class McpDataPlatform < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/txn2/mcp-data-platform/releases/download/v1.194.0/mcp-data-platform_1.194.0_linux_amd64.tar.gz"
-      sha256 "6b0f405dd8409dc3cdeb6bc957695e36c0362dbc7702db535333b3d61da1b626"
+      url "https://github.com/txn2/mcp-data-platform/releases/download/v1.195.0/mcp-data-platform_1.195.0_linux_amd64.tar.gz"
+      sha256 "b984ce19d8ad10682031d122467cb934e87b6c7e1142d479ce4bff0fbaec073a"
       def install
         bin.install "mcp-data-platform"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/txn2/mcp-data-platform/releases/download/v1.194.0/mcp-data-platform_1.194.0_linux_arm64.tar.gz"
-      sha256 "1cbd5c359fa8d0008668d2df5ae6810b4a719e0230f266f6fe7309903ef5f0cb"
+      url "https://github.com/txn2/mcp-data-platform/releases/download/v1.195.0/mcp-data-platform_1.195.0_linux_arm64.tar.gz"
+      sha256 "bf29e24451164ef508402c224c16f0afff6992e5c3427528396a367c481e7201"
       def install
         bin.install "mcp-data-platform"
       end
